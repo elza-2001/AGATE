@@ -1,0 +1,112 @@
+.dish-description {
+    margin-top: 35px;
+    &__title {
+        font-size: 1.2rem;
+        font-weight: $primary-weight;
+        line-height: 37.59px;
+    }
+    &__text {
+        font-size: $small-font;
+        line-height: 22.55px;
+        color:#474747;
+        margin: 15px 0;
+    }
+    &__price {
+        font-size: $small-font;
+        font-weight: 700;
+        line-height: 22.55px;
+    }
+}    
+
+@media screen and (max-width: 1024px) {
+    .dish-description {
+        margin-top: 15px;
+        &__title {
+            font-size: 1rem;
+            line-height: 31.33px;
+        }
+        &__text {
+            font-size: 0.6rem;
+            line-height: 18.8px;
+            margin: 15px 0 17px;
+        }
+        &__price {
+            font-size: 0.6rem;
+            line-height: 18.8px;
+        }
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .dish-description {
+        margin-top: 13px;
+        &__title {
+            font-size: 0.88rem;
+            line-height: 30.2px;
+        }
+        &__text {
+            font-size: 0.58rem;
+            line-height: 18.8px;
+            margin: 15px 0 17px;
+        }
+        &__price {
+            font-size: 0.58rem;
+            line-height: 18.8px;
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .dish-description {
+        max-width: 348px;
+        margin: 0 0 0 24px;
+        padding-top: 17px;
+        text-align: left;
+        &__text {
+            font-size: 0.8rem;
+            line-height: 25.06px;
+            margin: 20px 0 20px;
+        }
+        &__price {
+            font-size: 0.8rem;
+            line-height: 25.06px;
+        }
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .dish-description {
+        max-width: 350px;
+        margin: 0;
+        padding-top: 18px;
+        &__text {
+            font-size: 0.7rem;
+            line-height: 25.06px;
+            margin: 12px 0 12px;
+        }
+        &__price {
+            font-size: 0.7rem;
+            line-height: 25.06px;
+        }
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .dish-description {
+        max-width: 325px;
+        margin: 0;
+        padding-top: 10px;
+        &__title {
+            font-size: 0.78rem;
+        }
+        &__text {
+            font-size: 0.65rem;
+            line-height: 23.5px;
+            margin: 9px 0 9px;
+        }
+        &__price {
+            font-size: 0.65rem;
+            line-height: 23.5px;
+        }
+    }
+}

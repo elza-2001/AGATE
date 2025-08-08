@@ -1,0 +1,48 @@
+.nav-menu {
+    font-size: 0.88rem;
+    font-weight: $primary-weight;
+    line-height: 27.57px;
+    &__list:not(:last-child)::after {
+        content: "";
+        display: inline-block;
+        background-color: $primary-color;
+        height: 16px;
+        width: 1.5px;
+        margin: 0 25px;
+        vertical-align: middle;
+    }
+    &__list:hover {
+        text-decoration: underline;
+        font-size: 1rem;
+        transition-duration: 1.5s;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .nav-menu {
+        font-size: $small-font;
+        line-height: 22.55px;
+        &__list:not(:last-child)::after {
+            height: 13px;
+            margin: 0 25px;
+        }
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .nav-menu {
+        font-size: 0.6rem;
+        line-height: 21.55px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 8px;
+        &__list:not(:last-child)::after {
+            display: block;
+            margin: 7px auto;
+            height: 1.2px;
+            width: 15px;
+        }
+    }
+}
+

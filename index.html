@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <script src="https://kit.fontawesome.com/aad47375d5.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="styles/style.css">
+        <link rel="icon" href="favicon.ico" type="image/x-icon">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Ресторан AGATE</title>
+    </head>
+    <body>
+        <div class="restaurant">
+            <div class="wrapper">
+                <header class="header">
+                    <a class="agate" href="#">AGATE</a>
+                    <nav class="nav-menu">
+                        <a class="nav-menu__list" href="#about-us">О ресторане</a>
+                        <a class="nav-menu__list" href="#dishes">Меню</a>
+                        <a class="nav-menu__list" href="#our-contacts">Контакты</a>
+                    </nav>
+                </header>
+                <section class="banner">
+                    <h1 class="title">РЕСТОРАН АВТОРСКОЙ КУХНИ</h1>
+                    <p class="banner__text">Легкая атмосфера, европейская и азиатская кухня</p>
+                    <a href="#our-contacts" class="link link--white">Связаться с нами</a>
+                </section>
+            </div>
+        </div>
+        <main>
+            <section class="about-us" id="about-us">
+                <div class="wrapper">
+                    <p class="about-us__text">Мы понравимся вам своей легкой атмосферой, уровнем кухни и подачей блюд. Мы любим аристократичную простоту в интерьере, хорошую музыку и неповторимый ризотто нашего шефа, Максима Болова.</p>
+                </div>
+            </section>
+            <section class="photos">
+                <div class="wrapper">
+                    <div class="collage">
+                        <div class="collage__photo"><img src="img/bar.jpg" alt="Барная зона"></div>
+                        <div class="collage__photo"><img src="img/salad.jpg" alt="Вариант подачи салата"></div>
+                        <div class="collage__photo"><img src="img/first-course.jpg" alt="Вариант подачи горячего блюда"></div>
+                        <div class="collage__photo"><img src="img/cheese.jpg" alt="Вариант подачи сыра"></div>
+                        <div class="collage__photo"><img src="img/main-hall.jpg" alt="Основной зал"></div>
+                        <div class="collage__photo"><img src="img/dessert.jpg" alt="Вариант подачи десерта"></div>
+                    </div>
+                </div>
+            </section>
+            <section class="dishes" id="dishes">
+                <div class="wrapper">
+                    <h2 class="heading">Избранные блюда нашего меню</h2>
+                    <p class="dishes__text">Осеннее меню от шеф повара</p>
+                    <div class="dishes-block">
+                        <article class="dish dish--red">
+                            <div class="dish__img">
+                                <img src="img/pumpkin-soup.jpg" alt="Тыквенный суп">
+                            </div>
+                            <div class="dish-description">
+                                <h3 class="dish-description__title">Тыквенный суп</h3>
+                                <p class="dish-description__text">Осенний тыквенный суп. В игридиентах тыква, шампиньоны, щепотка мускатного ореха.</p>
+                                <span class="dish-description__price">1980р.</span>
+                            </div>
+                        </article>
+                        <article class="dish dish--green">
+                            <div class="dish__img">
+                                <img src="img/parpadelle.jpg" alt="Парпаделле">
+                            </div>
+                            <div class="dish-description">
+                                <h3 class="dish-description__title">Парпаделле</h3>
+                                <p class="dish-description__text">Итальянская паста с богатым вкусом свеклы и томатным песто, подается с базиликом и горошком.</p>
+                                <span class="dish-description__price">1400р.</span>
+                            </div>
+                        </article>
+                        <article class="dish dish--orange">
+                            <div class="dish__img">
+                                <img src="img/lynch-salad.jpg" alt="Линч салат">
+                            </div>
+                            <div class="dish-description">
+                                <h3 class="dish-description__title">Линч салат</h3>
+                                <p class="dish-description__text">Питательный утренний салат - это просто белковая бомба для любителей фитнеса.</p>
+                                <span class="dish-description__price">1300р.</span>
+                            </div>
+                        </article>
+                    </div>
+                    <a href="#" class="link link--black">Посмотреть меню</a>
+                </div>
+            </section>
+            <section class="chef">
+                <div class="wrapper">
+                    <img src="img/chef.jpg" alt="Шеф повар" class="chef__photo">
+                    <h2 class="heading">Максим Болов</h2>
+                    <p class="chef__text">Шеф повар AGATE</p>
+                    <p class="chef__description">Максим - ученик известного шеф повара Ерика Крауа. Принимает участие в крупнейших воркшопах, работал в ресторанах Франции, Бельгии и Финляндии. У Максима всегда свежее авторское видение меню.</p>
+                </div>
+            </section>
+        </main>
+        <footer class="our-contacts" id="our-contacts">
+            <div class="wrapper">
+                <h2 class="footer-title">Свяжитесь с нами</h2>
+                <ul class="list">
+                    <li class="list__contact"><a href="tel:11234567890">+1 123 456 78 90</a></li>
+                    <li class="list__contact"><a href="mailto:agate@yandex.com">agate@yandex.com</a></li>
+                    <li class="list__contact"><a href="https://www.google.com/maps/search/?api=1&query=59.9157130,30.3517119" target="_blank">Обводной канал, 75а. Санкт-Петербург</a></li>
+                </ul>
+                <p class="our-contacts__text">Мы открыты ежедневно в 12:00 - 12:00</p>
+                <div class="social-networks">
+                    <a class="social-networks__item" href="https://www.facebook.com" aria-label="наш фейсбук"><i class="fab fa-facebook-f"></i></a>
+                    <a class="social-networks__item" href="https://t.me" aria-label="наш телеграм"><i class="fab fa-twitter"></i></a>
+                    <a class="social-networks__item" href="https://www.instagram.com" aria-label="наш инстаграм"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </footer>
+        <a href="#" class="page-up"><i class="fa-solid fa-chevron-up"></i></a>
+    </body>
+</html>

@@ -1,0 +1,26 @@
+.agate {
+    font-size: 2rem;
+    font-weight: $primary-weight;
+    line-height: 62.65px;
+    &:hover {
+        text-decoration: underline;
+        font-size: 2.3rem;
+        transition-duration: 1.5s;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .agate {
+        font-size: 1.4rem;
+        line-height: 43.86px;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .agate {
+        font-size: 1.1rem;
+        line-height: 42.86px;
+    }
+}
+
+

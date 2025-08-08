@@ -1,0 +1,72 @@
+@mixin section-padding-1920 {
+    padding: 100px 0;
+    background-color: $primary-background;
+}
+
+@mixin dish-pseudo($content, $background-color) {
+    width: 58px;
+    height: 58px;
+    position: absolute;
+    border-radius: 50%;
+    top: -29px;
+    left: -29px;
+    color: $primary-color;
+    line-height: 58px;
+    font-size: 0.56rem;
+    font-weight: 600;
+    text-align: center;
+    content: $content;
+    background-color: $background-color;
+}
+
+@mixin section-padding-1024 {
+    padding: 80px 0;
+}
+
+@mixin dish-pseudo-1250 {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    top: -26px;
+    left: -26px;
+    line-height: 52px;
+    font-size: 0.5rem;
+}
+
+@mixin dish-pseudo-1024 {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    top: -23px;
+    left: -23px;
+    line-height: 46px;
+    font-size: 0.48rem;
+}
+
+@mixin dish-pseudo-1000 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    top: -20px;
+    left: -20px;
+    line-height: 40px;
+    font-size: 0.42rem;
+}
+
+@mixin section-padding-768 {
+    padding: 70px 0;
+}
+
+@mixin dish-pseudo-768 {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    top: -28px;
+    left: -28px;
+    line-height: 56px;
+    font-size: 0.56rem;
+}
+
+@mixin section-padding-550 {
+    padding: 55px 0;
+}

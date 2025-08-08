@@ -1,0 +1,26 @@
+.heading {
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 50.12px;
+}
+
+@media screen and (max-width: 1024px) {
+    .heading {
+        font-size: 1.4rem;
+        line-height: 43.86px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .heading {
+        font-size: 1.2rem;
+        line-height: 37.59px;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .heading {
+        font-size: 1rem;
+        line-height: 30px;
+    }
+}

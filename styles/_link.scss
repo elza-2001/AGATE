@@ -1,0 +1,45 @@
+.link {
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 60px;
+    border: 2px solid rgba(255, 255, 255, 1);
+    border-radius: 30px;
+    display: block;
+    width: 312px;
+    margin: 0 auto;
+    &--black {
+        border: 2px solid rgba(0, 0, 0, 1);
+    }
+    &--white:hover {
+        color: #000;
+        background-color: $primary-color;
+        border: 2px solid rgba(0, 0, 0, 1);
+        transform: scale(1.1);
+        transition-duration: 1.2s;
+    } 
+    &--black:hover {
+        color: $primary-color;
+        background-color: #000;
+        border: 2px solid $primary-color;
+        transform: scale(1.1);
+        transition-duration: 1.2s;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .link {
+        font-size: 0.68rem;
+        line-height: 48px;
+        width: 248px;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .link {
+        font-size: 0.62rem;
+        line-height: 40px;
+        width: 200px;
+    }
+}
+
+

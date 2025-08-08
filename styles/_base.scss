@@ -1,0 +1,59 @@
+@font-face {
+	font-family: 'SourceSerifPro';
+	src: url('../fonts/SourceSerifPro-Light.eot');
+	src: local('вє'), url('../fonts/SourceSerifPro-Light.woff') format('woff'), url('../fonts/SourceSerifPro-Light.ttf') format('truetype'), url('../fonts/SourceSerifPro-Light.svg') format('svg');
+	font-weight: 300;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'SourceSerifPro';
+	src: url('../fonts/SourceSerifPro-Regular.eot');
+	src: local('вє'), url('../fonts/SourceSerifPro-Regular.woff') format('woff'), url('../fonts/SourceSerifPro-Regular.ttf') format('truetype'), url('../fonts/SourceSerifPro-Regular.svg') format('svg');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'SourceSerifPro';
+	src: url('../fonts/SourceSerifPro-SemiBold.eot');
+	src: local('вє'), url('../fonts/SourceSerifPro-SemiBold.woff') format('woff'), url('../fonts/SourceSerifPro-SemiBold.ttf') format('truetype'), url('../fonts/SourceSerifPro-SemiBold.svg') format('svg');
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'SourceSerifPro';
+	src: url('../fonts/SourceSerifPro-Bold.eot');
+	src: local('вє'), url('../fonts/SourceSerifPro-Bold.woff') format('woff'), url('../fonts/SourceSerifPro-Bold.ttf') format('truetype'), url('../fonts/SourceSerifPro-Bold.svg') format('svg');
+	font-weight: 700;
+	font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: $primary-font;
+}
+
+body {
+    font-family: 'SourceSerifPro', Arial, sans-serif;
+    text-align: center;
+    font-weight: 300;
+    position: relative;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wrapper {
+	max-width: 1920px;
+	margin: 0 auto;
+}
+
